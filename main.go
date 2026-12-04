@@ -4,6 +4,7 @@ import (
 	"aoc/day1"
 	"aoc/day2"
 	"aoc/day3"
+	"aoc/day4"
 )
 
 func main(){
@@ -17,4 +18,8 @@ func main(){
 
 	ans = day3.Sol("day3/input.txt")
 	println(ans)
+
+	ans, ans1= day4.Sol("day4/input.txt")
+	println(ans)
+	println(ans1)
 }
